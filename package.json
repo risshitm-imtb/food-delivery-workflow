@@ -1,0 +1,14 @@
+{
+  "name": "pulsebite-food-delivery-workflow",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Root workspace shortcuts delegating frontend npm commands to ./frontend",
+  "scripts": {
+    "install:frontend": "npm --prefix frontend install",
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "test": "npm --prefix frontend test",
+    "lint": "npm --prefix frontend run lint",
+    "preview": "npm --prefix frontend run preview"
+  }
+}
